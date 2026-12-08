@@ -3,7 +3,7 @@ import { footerData } from '../../../data';
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#102A56] px-5 pt-10 text-white sm:px-8 sm:pt-12 lg:px-[5.2%]">
+    <footer className="w-full bg-primary-bg px-5 pt-10 text-white sm:px-8 sm:pt-12 lg:px-[5.2%]">
       <div className="grid grid-cols-2 gap-x-6 gap-y-10 pb-8 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-[1.4fr_0.9fr_0.7fr_1.3fr_0.8fr] lg:gap-8 lg:pb-10">
         <div className="col-span-2 min-w-0 sm:col-span-3 lg:col-span-1">
           <div className="inline-flex max-w-full items-center gap-2 bg-white px-2 py-2 text-primary-text">
