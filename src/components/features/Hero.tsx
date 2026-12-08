@@ -3,7 +3,7 @@ import Button from '../shared/Button';
 
 const Hero = () => {
   return (
-    <section className="flex flex-col gap-10 bg-[#EDF4FC] px-6 py-10 sm:px-8 sm:py-12 lg:flex-row lg:items-center lg:gap-8 lg:px-12 lg:py-16 xl:px-16">
+    <section className="flex flex-col gap-10 bg-secondary-bg px-6 py-10 sm:px-8 sm:py-12 lg:flex-row lg:items-center lg:gap-8 lg:px-12 lg:py-16 xl:px-16">
       <div className="flex min-w-0 flex-1 flex-col gap-6 lg:gap-8">
         <div className="flex items-center gap-3">
           <span className="h-0.5 w-7 shrink-0 bg-primary-bg" />

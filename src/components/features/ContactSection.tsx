@@ -12,10 +12,9 @@ export default function ContactSection() {
             Let&apos;s Talk Cables
           </span>
         </div>
-        <h2 className="text-3xl leading-tight font-bold sm:text-4xl lg:text-5xl">
-          Tell us what you’re
-          <br className="hidden sm:block" />
-          {' '}looking for.
+        <h2 className="text-3xl leading-tight font-bold">
+          Tell us what you’re <br className="hidden sm:block" />
+          looking for.
         </h2>
         <p className="mt-4 text-sm leading-6 sm:mt-5 sm:text-base sm:leading-7">
           Share the wire category, size and quantity you need. For product
