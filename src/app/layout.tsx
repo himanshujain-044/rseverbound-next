@@ -1,20 +1,19 @@
 import type { Metadata } from 'next';
-import { Roboto, Roboto_Mono } from 'next/font/google';
+// import { Roboto, Roboto_Mono } from 'next/font/google';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import './globals.css';
 
+// const roboto = Roboto({
+//   variable: '--font-roboto',
+//   subsets: ['latin'],
+//   weight: ['400', '500', '700'],
+// });
 
-const roboto = Roboto({
-  variable: '--font-roboto',
-  subsets: ['latin'],
-  weight: ['400', '500', '700'],
-});
-
-const robotoMono = Roboto_Mono({
-  variable: '--font-roboto-mono',
-  subsets: ['latin'],
-});
+// const robotoMono = Roboto_Mono({
+//   variable: '--font-roboto-mono',
+//   subsets: ['latin'],
+// });
 
 export const metadata: Metadata = {
   title: 'RS Ever Bound - Electrical Wires & Cables',
@@ -24,14 +23,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
-    <html
-      lang="en"
-      className={`${roboto.variable} ${robotoMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`h-full antialiased`}>
       <body className="min-h-full flex flex-col font-roboto">
         <Navbar />
         {children}
-        <Footer/>
+        <Footer />
       </body>
     </html>
   );
